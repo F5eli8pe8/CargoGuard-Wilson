@@ -112,9 +112,10 @@ Seguindo a delimitação do desafio, esta versão:
 | Integrante | Responsabilidade |
 |---|---|
 | **Valdenilson Felipe Souza Silva** | Arquitetura e desenvolvimento do fluxo de automação (Make.com), integração com IA (Google Gemini) e testes de ponta a ponta |
-| _[nome]_ | _[responsabilidade]_ |
-| _[nome]_ | _[responsabilidade]_ |
-| _[nome]_ | _[responsabilidade]_ |
+| **Fernanda Carneiro de Laia** | Arquitetura e desenvolvimento de prompt de interface (Google Ai Studio), Desenvolvimento de Slide |
+| **Pedro Henrique Cadelucci Couto** | Auxiliar desenvolvendo prompts e procurando corrigir problemas |
+| **Greice Lima Rocha** | Auxiliar no desenvolvimento dos prompts, Slides e fluxo |
+| **Vinicio Dos Santos** | Auxiliar no desenvolvimento do fluxo e dos Slides |
 
 ---
 
